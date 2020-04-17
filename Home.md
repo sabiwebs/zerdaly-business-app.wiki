@@ -12,4 +12,12 @@ This is a Flutter App where businesses and deliveries can register and provide a
 - I learned to disable products if they run out of stock.
 
 ### App photos
-![](https://ibb.co/v31WWzv)
+
+- This is the dashboard view.
+![](https://i.imgur.com/tyOjEkx.jpg)
+
+- This is the products view.
+![](https://i.imgur.com/D0x32sr.jpg)
+
+- This is the add product view.
+![](https://i.imgur.com/34NANa1.jpg)
