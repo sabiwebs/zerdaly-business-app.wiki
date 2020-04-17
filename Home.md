@@ -10,14 +10,13 @@ This is a Flutter App where businesses and deliveries can register and provide a
 - I learned to structure a timeline of payouts to the businesses and deliveries.
 - I learned to calculate the time and the costs of a shipping depending you area.
 - I learned to disable products if they run out of stock.
-
 ### App photos
 
 - This is the dashboard view.
-![](https://i.imgur.com/tyOjEkx.jpg)
+<p align="center"><img src="https://i.imgur.com/tyOjEkx.jpg" width="300"></p>
 
 - This is the products view.
-![](https://i.imgur.com/D0x32sr.jpg)
+<p align="center"><img src="https://i.imgur.com/D0x32sr.jpg" width="300"></p>
 
 - This is the add product view.
-![](https://i.imgur.com/34NANa1.jpg)
+<p align="center"><img src="https://i.imgur.com/34NANa1.jpg" width="300"></p>
